@@ -2,7 +2,7 @@
 
 Demo project to test XEE prevention API in Java Xerces.
 
-[![Maven](https://github.com/thomasleplus/xee/workflows/Maven/badge.svg)](https://github.com/thomasleplus/xee/actions?query=workflow:"Maven")
+[![Maven](https://github.com/thomasleplus/xee/actions/workflows/maven.yml/badge.svg?branch=main)](https://github.com/thomasleplus/xee/actions?query=workflow:"Maven"+branch:main)
 
 The `external-general-entities = false` feature is accepted but not
 blocking entity loading in the Xerces `ValidatorImpl`. We need to use
